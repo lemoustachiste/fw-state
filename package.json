@@ -1,5 +1,5 @@
 {
-  "name": "fw-state",
+  "name": "@learningmachine/fw-state",
   "version": "0.1.4",
   "description": "",
   "main": "dist/fw-state-cjs.js",
