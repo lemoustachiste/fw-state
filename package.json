@@ -1,6 +1,6 @@
 {
   "name": "@learningmachine/fw-state",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "",
   "main": "dist/fw-state-cjs.js",
   "module": "dist/fw-state.js",
