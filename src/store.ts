@@ -1,5 +1,5 @@
 import { Subscription, Bus } from "./bus";
-import { makerOf } from "./makerOf";
+import type { makerOf } from "./makerOf";
 
 
 export interface HandlerWrapper {
