@@ -1,12 +1,18 @@
-import typescript from 'rollup-plugin-typescript2';
-import babel from 'rollup-plugin-babel';
+import typescript from '@rollup/plugin-typescript';
 
 export default {
-  entry: "src/index.ts",
-  dest: "dist/fw-state.js",
+  input: "src/index.ts",
+  output: [
+    {
+      file: "dist/fw-state.js",
+      format: "esm"
+    },
+    {
+      file: "dist/fw-state-cjs.js",
+      format: "cjs"
+    }
+  ],
   plugins: [
-    typescript(),
-    babel()
+    typescript()
   ]
-}
-
+};
